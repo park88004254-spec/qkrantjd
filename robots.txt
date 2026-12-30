@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ropewoker.com/sitemap.xml
+Sitemap: https://ropeworker.com/sitemap.xml
